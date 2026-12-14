@@ -1,26 +1,22 @@
-<h1 align="center">Welcome to bcak613's Space 👋</h1>
+### Bao-Cuong Diep
 
-<p align="center">
-  <img src="https://img.shields.io/badge/-Open%20Source-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Developer-blue?style=for-the-badge" />
-</p>
+Full-stack, data, and AI tooling engineer based in Ho Chi Minh City, Vietnam.  
+Focused on production web systems, local-first analytics pipelines, and deterministic QA guardrails for AI coding agents.
 
 ---
 
-## 🚀 About Me
+### Selected Public Projects
 
-- 🔭 I’m currently exploring new technologies and building side projects.
-- 🌱 Always learning and refining my craft.
-- 💬 Ask me about web development, Python, or open-source.
-- ⚡ Fun fact: I enjoy solving puzzles and creative coding challenges.
+| Project | Focus | Stack |
+|---|---|---|
+| **[clickstream-analytics](https://github.com/bcak613/clickstream-analytics)** ([Live Demo](https://dashboard-delta-ten-67.vercel.app)) | 67.5M-event e-commerce clickstream ETL (9 GB CSV → Star Schema SCD Type 2 → 165 KB Parquet) with an in-browser DuckDB-WASM dashboard. | Python, Polars, DuckDB-WASM, TypeScript |
+| **[GChat-Connector](https://github.com/bcak613/GChat-Connector)** | Collects messages across active Google Chat Spaces and generates decision & action-item digests with Gemini. | Node.js, JavaScript, Google Chat API, Gemini |
+| **[ProjectMLOps](https://github.com/bcak613/ProjectMLOps)** | End-to-end MLOps pipeline and experiment tracking workflow. | Python, MLOps |
 
-## 🛠️ Technologies & Tools
+---
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+### Core Stack
 
-## 📈 GitHub Stats
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bcak613&show_icons=true&theme=radical)](https://github.com/bcak613)
+- **Web & UI Tooling:** TypeScript, Next.js, React, Tailwind CSS, CDP / Playwright layout verification
+- **Data & Analytics:** Python, Polars, DuckDB / DuckDB-WASM, PostgreSQL, SQL Server
+- **AI & Infra:** LLM agent workflows, MCP servers, Docker, Linux self-hosting
